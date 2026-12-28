@@ -1,0 +1,13 @@
+﻿EXIT_CODE_EXTRACT: 0
+EXIT_CODE_VERIFICADO: 0
+LEAN_ACTIVOS: 0
+--- Teorema182FiltroDiferencia.lean ---
+'CuadradosMagicos3x3.Nivel3.Seccion8_27.filtro_diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- Teorema182FiltroDiferenciaVerificado.lean ---
+'CuadradosMagicos3x3.Nivel3.Seccion8_27.filtro_diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MILO.Teorema182.puente_encaje_factorizado_n1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MILO.Teorema182.excluye_producto_impar_182' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MILO.Teorema182.positividad_y_complemento_182' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MILO.Teorema182.descomposicion_mitad_182' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MILO.Teorema182.testigos_exactos_182' does not depend on any axioms
+'MILO.Teorema182.teorema_maestro_182' depends on axioms: [propext, Classical.choice, Quot.sound]

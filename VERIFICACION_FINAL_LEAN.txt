@@ -1,0 +1,31 @@
+VERIFICACION FORMAL FINAL — TEOREMA #182 DE MILO
+=================================================
+Teorema: CuadradosMagicos3x3.Nivel3.Seccion8_27.filtro_diferencia
+Seccion del cuaderno: 8.27 (FORMAL_N3/FactorizacionSubcasoA8_27.lean, lineas 27-32)
+Fecha local (Honda, Tolima, Colombia): 2026-12-27 14:00 COT
+Toolchain: leanprover/lean4:v4.36.0
+Compilacion en serie: LEAN_NUM_THREADS=1, -j 1, LEAN_ACTIVOS=0
+
+RESULTADO DE COMPILACION
+------------------------
+- Teorema182FiltroDiferencia.lean:           EXIT_CODE = 0 (0 errores, 0 advertencias)
+- Teorema182FiltroDiferenciaVerificado.lean: EXIT_CODE = 0 (0 errores, 0 advertencias)
+- sorry / sorryAx: 0
+- native_decide: 0 (no utilizado)
+
+AXIOMAS VERIFICADOS (#print axioms)
+-----------------------------------
+1. CuadradosMagicos3x3.Nivel3.Seccion8_27.filtro_diferencia : [propext, Classical.choice, Quot.sound]
+2. MILO.Teorema182.puente_encaje_factorizado_n1             : [propext, Classical.choice, Quot.sound]
+3. MILO.Teorema182.excluye_producto_impar_182               : [propext, Classical.choice, Quot.sound]
+4. MILO.Teorema182.positividad_y_complemento_182            : [propext, Classical.choice, Quot.sound]
+5. MILO.Teorema182.descomposicion_mitad_182                 : [propext, Classical.choice, Quot.sound]
+6. MILO.Teorema182.testigos_exactos_182                     : 0 axiomas
+7. MILO.Teorema182.teorema_maestro_182                      : [propext, Classical.choice, Quot.sound]
+
+CONTRASTE SIMBOLICO Y MAQUETACION PDF
+-------------------------------------
+- SymPy 1.14.0: ALL_OK (identidad exacta encaje_factorizado_n1 y testigos (7,1,1,1,0), (11,1,1,1,1))
+- Articulo_Cientifico_Teorema_182.pdf:   4 paginas (min 4), undef=0, overfull=0, pagebreaks=0, floats=0, md_bold=0
+- Demostracion_Completa_Teorema_182.pdf: 5 paginas (min 5), undef=0, overfull=0, pagebreaks=0, floats=0, md_bold=0
+- Compuerta automatica compilar_pdfs_teorema.py: ALL_OK=True
